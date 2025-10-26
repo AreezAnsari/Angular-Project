@@ -1,0 +1,25 @@
+<div class="product-page">
+  <div class="product-card">
+    <!-- Left Side: Image -->
+    <div class="product-image">
+      <img [src]="productData.img" [alt]="productData.name">
+    </div>
+
+    <!-- Right Side: Details -->
+    <div class="product-info">
+      <h2 class="product-name">
+        {{ productData.name | titlecase }}
+        <span *ngIf="costly" class="costly-tag">Costly 💸</span>
+      </h2>
+
+      <p class="product-desc">{{ productData.description }}</p>
+      <p class="product-price">{{ productData.price | currency: 'INR' }}</p>
+
+      <div class="button-group">
+        <button class="buy-btn">Buy Now</button>
+        <button class="next-btn" (click)="onClickNext()">Next Product</button>
+      </div>
+    </div>
+  </div>
+</div>
+

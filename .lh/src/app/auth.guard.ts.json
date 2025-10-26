@@ -1,0 +1,30 @@
+{
+    "sourceFile": "src/app/auth.guard.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1761399719644,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761399725150,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n import { CanActivateFn } from '@angular/router';\n import { ProductService } from './product.service';\n+import { inject } from '@angular/core';\n \n export const authGuard: CanActivateFn = (route, state) => {\n-  const ProductService\n+  const ProductService = inject\n   return true;\n };\n"
+                },
+                {
+                    "date": 1761399731558,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,7 +2,8 @@\n import { ProductService, ProductService } from './product.service';\n import { inject } from '@angular/core';\n \n export const authGuard: CanActivateFn = (route, state) => {\n-  const ProductService = inject(ProductService)\n+  const ProductService = inject(ProductService);\n+  \n   return true;\n };\n"
+                },
+                {
+                    "date": 1761399749754,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import { CanActivateFn } from '@angular/router';\n+import { CanActivateFn, Router } from '@angular/router';\n import { ProductService, ProductService } from './product.service';\n import { inject } from '@angular/core';\n \n export const authGuard: CanActivateFn = (route, state) => {\n"
+                }
+            ],
+            "date": 1761399719644,
+            "name": "Commit-0",
+            "content": "import { CanActivateFn } from '@angular/router';\nimport { ProductService } from './product.service';\n\nexport const authGuard: CanActivateFn = (route, state) => {\n  const ProductService\n  return true;\n};\n"
+        }
+    ]
+}

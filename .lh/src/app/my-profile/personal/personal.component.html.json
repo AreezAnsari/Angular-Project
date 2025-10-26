@@ -1,0 +1,54 @@
+{
+    "sourceFile": "src/app/my-profile/personal/personal.component.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 9,
+            "patches": [
+                {
+                    "date": 1760260176456,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1760260192119,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n     </div>\n \n     <!-- Right Side: User Details -->\n     <div class=\"profile-info\">\n-      <h2 class=\"user-name\">{{ userData.name | titlecase }}</h2>\n+      <h2 class=\"user-name\"></h2>\n       <p class=\"user-email\"><strong>Email:</strong> {{ userData.email }}</p>\n       <p class=\"user-address\"><strong>Address:</strong> {{ userData.address }}</p>\n \n       <div class=\"button-group\">\n"
+                },
+                {
+                    "date": 1760260198274,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n <div class=\"profile-page\">\n   <div class=\"profile-card\">\n     <!-- Left Side: Profile Image -->\n     <div class=\"profile-image\">\n-      <img [src]=\"userData.profileImg\" [alt]=\"userData.name\">\n+      <>\n     </div>\n \n     <!-- Right Side: User Details -->\n     <div class=\"profile-info\">\n"
+                },
+                {
+                    "date": 1760260205521,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,15 +1,15 @@\n <div class=\"profile-page\">\n   <div class=\"profile-card\">\n     <!-- Left Side: Profile Image -->\n     <div class=\"profile-image\">\n-      <>\n+      <!-- <> -->\n     </div>\n \n     <!-- Right Side: User Details -->\n     <div class=\"profile-info\">\n       <h2 class=\"user-name\"></h2>\n-      <p class=\"user-email\"><strong>Email:</strong> {{ userData.email }}</p>\n+      <p class=\"user-email\"><strong>Email:</p>\n       <p class=\"user-address\"><strong>Address:</strong> {{ userData.address }}</p>\n \n       <div class=\"button-group\">\n         <button class=\"edit-btn\">Edit Profile</button>\n"
+                },
+                {
+                    "date": 1760260211203,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n     <!-- Right Side: User Details -->\n     <div class=\"profile-info\">\n       <h2 class=\"user-name\"></h2>\n       <p class=\"user-email\"><strong>Email:</p>\n-      <p class=\"user-address\"><strong>Address:</strong> {{ userData.address }}</p>\n+      <p class=\"user-address\"><strong>Address:</p>\n \n       <div class=\"button-group\">\n         <button class=\"edit-btn\">Edit Profile</button>\n         <button class=\"logout-btn\" (click)=\"onLogout()\">Logout</button>\n"
+                },
+                {
+                    "date": 1760260218773,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n       <p class=\"user-address\"><strong>Address:</p>\n \n       <div class=\"button-group\">\n         <button class=\"edit-btn\">Edit Profile</button>\n-        <button class=\"logout-btn\" (click)=\"onLogout()\">Logout</button>\n+        <button class=\"logout-btn\" >Logout</button>\n       </div>\n     </div>\n   </div>\n </div>\n"
+                },
+                {
+                    "date": 1760260227789,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n \n     <!-- Right Side: User Details -->\n     <div class=\"profile-info\">\n       <h2 class=\"user-name\"></h2>\n-      <p class=\"user-email\"><strong>Email:</p>\n+      <p class=\"user-email\">Email:</p>\n       <p class=\"user-address\"><strong>Address:</p>\n \n       <div class=\"button-group\">\n         <button class=\"edit-btn\">Edit Profile</button>\n"
+                },
+                {
+                    "date": 1760260905544,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,8 @@\n <div class=\"profile-page\">\n   <div class=\"profile-card\">\n     <!-- Left Side: Profile Image -->\n     <div class=\"profile-image\">\n-      <!-- <> -->\n     </div>\n \n     <!-- Right Side: User Details -->\n     <div class=\"profile-info\">\n"
+                },
+                {
+                    "date": 1760260995439,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,18 +0,0 @@\n-<div class=\"profile-page\">\n-  <div class=\"profile-card\">\n-    <div class=\"profile-image\">\n-    </div>\n-\n-    <!-- Right Side: User Details -->\n-    <div class=\"profile-info\">\n-      <h2 class=\"user-name\"></h2>\n-      <p class=\"user-email\">Email:</p>\n-      <p class=\"user-address\">Address:</p>\n-\n-      <div class=\"button-group\">\n-        <button class=\"edit-btn\">Edit Profile</button>\n-        <button class=\"logout-btn\">Logout</button>\n-      </div>\n-    </div>\n-  </div>\n-</div>\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1760261315558,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,1 @@\n-<ul class=\"nav nav-tabs\">\n-  <li class=\"nav-item\">\n-    <a class=\"nav-link active\" aria-current=\"page\" href=\"#\">Active</a>\n-  </li>\n-  <li class=\"nav-item\">\n-    <a class=\"nav-link\" href=\"#\">Link</a>\n-  </li>\n-  <li class=\"nav-item\">\n-    <a class=\"nav-link\" href=\"#\">Link</a>\n-  </li>\n-  <li class=\"nav-item\">\n-    <a class=\"nav-link disabled\" aria-disabled=\"true\">Disabled</a>\n-  </li>\n-</ul>\n+\n"
+                }
+            ],
+            "date": 1760260176456,
+            "name": "Commit-0",
+            "content": "<div class=\"profile-page\">\n  <div class=\"profile-card\">\n    <!-- Left Side: Profile Image -->\n    <div class=\"profile-image\">\n      <img [src]=\"userData.profileImg\" [alt]=\"userData.name\">\n    </div>\n\n    <!-- Right Side: User Details -->\n    <div class=\"profile-info\">\n      <h2 class=\"user-name\">{{ userData.name | titlecase }}</h2>\n      <p class=\"user-email\"><strong>Email:</strong> {{ userData.email }}</p>\n      <p class=\"user-address\"><strong>Address:</strong> {{ userData.address }}</p>\n\n      <div class=\"button-group\">\n        <button class=\"edit-btn\">Edit Profile</button>\n        <button class=\"logout-btn\" (click)=\"onLogout()\">Logout</button>\n      </div>\n    </div>\n  </div>\n</div>\n"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "sourceFile": "src/app/cards/cards.module.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 8,
+            "patches": [
+                {
+                    "date": 1761397670512,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761397682814,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,20 @@\n+import { NgModule } from '@angular/core';\n+import { CommonModule } from '@angular/common';\n+\n+import { CardsRoutingModule } from './cards-routing.module';\n+\n+const routes: Routes = [\n+  {\n+    path:'',\n+    loadChildren: () => import('./cards/cards.module').then(),\n+  },\n+]\n+\n+@NgModule({\n+  declarations: [],\n+  imports: [\n+    CommonModule,\n+    CardsRoutingModule\n+  ]\n+})\n+export class CardsModule { }\n"
+                },
+                {
+                    "date": 1761397690111,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n \n const routes: Routes = [\n   {\n     path:'',\n-    loadChildren: () => import('./cards/cards.module').then(),\n+    \n   },\n ]\n \n @NgModule({\n"
+                },
+                {
+                    "date": 1761397720523,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,13 +1,14 @@\n import { NgModule } from '@angular/core';\n import { CommonModule } from '@angular/common';\n \n import { CardsRoutingModule } from './cards-routing.module';\n+import { Routes } from '@angular/router';\n \n const routes: Routes = [\n   {\n     path:'',\n-    \n+\n   },\n ]\n \n @NgModule({\n@@ -17,23 +18,4 @@\n     CardsRoutingModule\n   ]\n })\n export class CardsModule { }\n-import { NgModule } from '@angular/core';\n-import { CommonModule } from '@angular/common';\n-\n-import { CardsRoutingModule } from './cards-routing.module';\n-\n-const routes: Routes = [\n-  {\n-    path:'home',\n-    loadChildren: () => import('./cards/cards.module').then(),\n-  },\n-\n-@NgModule({\n-  declarations: [],\n-  imports: [\n-    CommonModule,\n-    CardsRoutingModule\n-  ]\n-})\n-export class CardsModule { }\n"
+                },
+                {
+                    "date": 1761397726496,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n \n const routes: Routes = [\n   {\n     path:'',\n-\n+    \n   },\n ]\n \n @NgModule({\n"
+                },
+                {
+                    "date": 1761397734258,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n \n const routes: Routes = [\n   {\n     path:'',\n-    \n+    component: Cards\n   },\n ]\n \n @NgModule({\n"
+                },
+                {
+                    "date": 1761397741375,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,15 +2,16 @@\n import { CommonModule } from '@angular/common';\n \n import { CardsRoutingModule } from './cards-routing.module';\n import { Routes } from '@angular/router';\n+import { CardsComponent } from './cards.component';\n \n const routes: Routes = [\n   {\n     path:'',\n-    component: Cards\n+    component: CardsComponent\n   },\n-]\n+];\n \n @NgModule({\n   declarations: [],\n   imports: [\n"
+                },
+                {
+                    "date": 1761397813313,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,15 +4,10 @@\n import { CardsRoutingModule } from './cards-routing.module';\n import { Routes } from '@angular/router';\n import { CardsComponent } from './cards.component';\n \n-const routes: Routes = [\n-  {\n-    path:'',\n-    component: CardsComponent\n-  },\n-];\n \n+\n @NgModule({\n   declarations: [],\n   imports: [\n     CommonModule,\n"
+                },
+                {
+                    "date": 1761397846279,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,8 @@\n import { NgModule } from '@angular/core';\n import { CommonModule } from '@angular/common';\n \n import { CardsRoutingModule } from './cards-routing.module';\n-import { Routes } from '@angular/router';\n-import { CardsComponent } from './cards.component';\n \n \n \n @NgModule({\n"
+                }
+            ],
+            "date": 1761397670512,
+            "name": "Commit-0",
+            "content": "import { NgModule } from '@angular/core';\nimport { CommonModule } from '@angular/common';\n\nimport { CardsRoutingModule } from './cards-routing.module';\n\nconst routes: Routes = [\n  {\n    path:'home',\n    loadChildren: () => import('./cards/cards.module').then(),\n  },\n\n@NgModule({\n  declarations: [],\n  imports: [\n    CommonModule,\n    CardsRoutingModule\n  ]\n})\nexport class CardsModule { }\n"
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "sourceFile": "src/app/about-us/about-us.component.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 6,
+            "patches": [
+                {
+                    "date": 1759651425850,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1759651595096,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,45 @@\n-<p>about-us works!</p>\n+<section class=\"about-us py-5 px-4\">\n+  <div class=\"container\">\n+    <h2 class=\"text-center mb-5 fw-bold text-primary\">About Us</h2>\n+\n+    <div class=\"row align-items-center\">\n+      <!-- Image -->\n+      <div class=\"col-md-6 mb-4 mb-md-0 text-center\">\n+        <img src=\"assets/about-us-store.jpg\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n+      </div>\n+\n+      <!-- Text -->\n+      <div class=\"col-md-6\">\n+        <h3 class=\"fw-semibold mb-3\">Welcome to <span class=\"text-primary\">ELX Electronics</span></h3>\n+        <p class=\"text-muted\">\n+          <strong>ELX</strong> is your one-stop destination for the latest and most reliable electronic gadgets and accessories.\n+          From smartphones and laptops to smart home devices, we bring you high-quality products at the best prices.\n+        </p>\n+        <p class=\"text-muted\">\n+          Founded by passionate tech enthusiasts, our goal is to make advanced technology easily accessible and affordable for everyone.\n+          With a customer-first approach, we ensure secure payments, fast delivery, and dedicated support.\n+        </p>\n+\n+        <div class=\"features mt-3\">\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  100% Genuine Products</p>\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  Fast & Secure Delivery</p>\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  Easy Returns & Refunds</p>\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  24/7 Customer Support</p>\n+        </div>\n+\n+        <a href=\"/shop\" class=\"btn btn-primary mt-4 px-4\">Shop Now</a>\n+      </div>\n+    </div>\n+\n+    <!-- Mission Section -->\n+    <div class=\"row mt-5\">\n+      <div class=\"col text-center\">\n+        <h4 class=\"fw-semibold mb-3 text-secondary\">Our Mission</h4>\n+        <p class=\"text-muted mx-auto\" style=\"max-width: 700px;\">\n+          We aim to build a trusted digital marketplace where every customer enjoys a smooth, secure,\n+          and satisfying shopping experience. Our mission is to connect people with innovation and make technology simple for everyone.\n+        </p>\n+      </div>\n+    </div>\n+  </div>\n+</section>\n"
+                },
+                {
+                    "date": 1759651726838,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n \n     <div class=\"row align-items-center\">\n       <!-- Image -->\n       <div class=\"col-md-6 mb-4 mb-md-0 text-center\">\n-        <img src=\"assets/about-us-store.jpg\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n+        <img src=\"assets/\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n       </div>\n \n       <!-- Text -->\n       <div class=\"col-md-6\">\n"
+                },
+                {
+                    "date": 1759651733167,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n \n     <div class=\"row align-items-center\">\n       <!-- Image -->\n       <div class=\"col-md-6 mb-4 mb-md-0 text-center\">\n-        <img src=\"assets/\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n+        <img src=\"assets/Image/s\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n       </div>\n \n       <!-- Text -->\n       <div class=\"col-md-6\">\n"
+                },
+                {
+                    "date": 1759651753067,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n \n     <div class=\"row align-items-center\">\n       <!-- Image -->\n       <div class=\"col-md-6 mb-4 mb-md-0 text-center\">\n-        <img src=\"assets/Image/s\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n+        <img src=\"...a\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n       </div>\n \n       <!-- Text -->\n       <div class=\"col-md-6\">\n"
+                },
+                {
+                    "date": 1759651767938,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n \n     <div class=\"row align-items-center\">\n       <!-- Image -->\n       <div class=\"col-md-6 mb-4 mb-md-0 text-center\">\n-        <img src=\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n+        <img src=\"\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n       </div>\n \n       <!-- Text -->\n       <div class=\"col-md-6\">\n"
+                },
+                {
+                    "date": 1759651774184,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,45 @@\n+<section class=\"about-us py-5 px-4\">\n+  <div class=\"container\">\n+    <h2 class=\"text-center mb-5 fw-bold text-primary\">About Us</h2>\n+\n+    <div class=\"row align-items-center\">\n+      <!-- Image -->\n+      <div class=\"col-md-6 mb-4 mb-md-0 text-center\">\n+        <img src=\"C:\\Angular js\\bootstrap-setup\\src\\assets\\images\\Shoes.webp\" alt=\"Our Store\" class=\"img-fluid rounded-4 shadow\">\n+      </div>\n+\n+      <!-- Text -->\n+      <div class=\"col-md-6\">\n+        <h3 class=\"fw-semibold mb-3\">Welcome to <span class=\"text-primary\">ELX Electronics</span></h3>\n+        <p class=\"text-muted\">\n+          <strong>ELX</strong> is your one-stop destination for the latest and most reliable electronic gadgets and accessories.\n+          From smartphones and laptops to smart home devices, we bring you high-quality products at the best prices.\n+        </p>\n+        <p class=\"text-muted\">\n+          Founded by passionate tech enthusiasts, our goal is to make advanced technology easily accessible and affordable for everyone.\n+          With a customer-first approach, we ensure secure payments, fast delivery, and dedicated support.\n+        </p>\n+\n+        <div class=\"features mt-3\">\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  100% Genuine Products</p>\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  Fast & Secure Delivery</p>\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  Easy Returns & Refunds</p>\n+          <p class=\"mb-2\"><i class=\"bi bi-check-circle text-success\"></i>  24/7 Customer Support</p>\n+        </div>\n+\n+        <a href=\"/shop\" class=\"btn btn-primary mt-4 px-4\">Shop Now</a>\n+      </div>\n+    </div>\n+\n+    <!-- Mission Section -->\n+    <div class=\"row mt-5\">\n+      <div class=\"col text-center\">\n+        <h4 class=\"fw-semibold mb-3 text-secondary\">Our Mission</h4>\n+        <p class=\"text-muted mx-auto\" style=\"max-width: 700px;\">\n+          We aim to build a trusted digital marketplace where every customer enjoys a smooth, secure,\n+          and satisfying shopping experience. Our mission is to connect people with innovation and make technology simple for everyone.\n+        </p>\n+      </div>\n+    </div>\n+  </div>\n+</section>\n"
+                }
+            ],
+            "date": 1759651425849,
+            "name": "Commit-0",
+            "content": "<p>about-us works!</p>\n"
+        }
+    ]
+}

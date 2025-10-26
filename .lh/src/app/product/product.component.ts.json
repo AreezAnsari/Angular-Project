@@ -1,0 +1,34 @@
+{
+    "sourceFile": "src/app/product/product.component.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1760253342928,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1760253353705,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,12 @@\n import { Component } from '@angular/core';\n+import { Product } from '../product.model';\n \n @Component({\n   selector: 'app-product',\n   templateUrl: './product.component.html',\n   styleUrls: ['./product.component.css']\n })\n export class ProductComponent {\n-  constructor\n+  constructor(private productService)\n \n }\n"
+                },
+                {
+                    "date": 1760253359189,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,7 +6,7 @@\n   templateUrl: './product.component.html',\n   styleUrls: ['./product.component.css']\n })\n export class ProductComponent {\n-  constructor(private productService)\n+  constructor(private productService : Pro)\n \n }\n"
+                },
+                {
+                    "date": 1760253366359,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,7 +7,9 @@\n   templateUrl: './product.component.html',\n   styleUrls: ['./product.component.css']\n })\n export class ProductComponent {\n-  constructor(private productService : ProductService)\n+  constructor(private productService : ProductService){\n+    \n+  }\n \n }\n"
+                },
+                {
+                    "date": 1760253405522,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,5 +10,9 @@\n export class ProductComponent {\n   constructor(private productService : ProductService){\n   }\n \n+  ngOnInit() {\n+    \n+  }\n+\n }\n"
+                }
+            ],
+            "date": 1760253342928,
+            "name": "Commit-0",
+            "content": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-product',\n  templateUrl: './product.component.html',\n  styleUrls: ['./product.component.css']\n})\nexport class ProductComponent {\n  constructor\n\n}\n"
+        }
+    ]
+}

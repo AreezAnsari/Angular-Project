@@ -1,0 +1,18 @@
+{
+    "sourceFile": "src/app/my-profile/address/address.component.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1760261706506,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1760261706506,
+            "name": "Commit-0",
+            "content": "<div class=\"address-page\">\n  <div class=\"address-card\">\n    <!-- Left Side: Address Illustration -->\n    <div class=\"address-image\">\n      <img src=\"https://cdn-icons-png.flaticon.com/512/535/535239.png\" alt=\"Address Icon\">\n    </div>\n\n    <!-- Right Side: Address Details -->\n    <div class=\"address-info\">\n      <h2 class=\"address-title\">Delivery Address</h2>\n\n      <div class=\"address-details\">\n        <p><strong>Name:</strong> Ansari Muhammed Areez</p>\n        <p><strong>Address:</strong> 501, Areez Residency, Near Bharat College</p>\n        <p><strong>City:</strong> Badlapur</p>\n        <p><strong>State:</strong> Maharashtra</p>\n        <p><strong>Pincode:</strong> 421503</p>\n        <p><strong>Mobile:</strong> +91 98765 43210</p>\n      </div>\n\n      <div class=\"button-group\">\n        <button class=\"edit-btn\">Edit Address</button>\n        <button class=\"delete-btn\">Delete</button>\n      </div>\n    </div>\n  </div>\n</div>\n"
+        }
+    ]
+}

@@ -1,0 +1,154 @@
+{
+    "sourceFile": "src/app/app.component.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 34,
+            "patches": [
+                {
+                    "date": 1757772050362,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1757772055519,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import { Component } from '@angular/core';\n import { NgModel } from '@angular/forms';\n-import {}\n+import { NavbarComponent } from './navbar/navbar.component';\n \n @Component({\n   selector: 'app-root',\n   templateUrl: './app.component.html',\n"
+                },
+                {
+                    "date": 1757772207486,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,8 +11,9 @@\n   title = 'Bootstrap';\n   num=0;\n   str=\"\";\n   str2=this.str.length;\n+    currDate= new Date()\n \n   onClickMi(){\n     // this.num++;\n \n"
+                },
+                {
+                    "date": 1757851129779,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import { Component } from '@angular/core';\n import { NgModel } from '@angular/forms';\n-import { NavbarComponent } from './navbar/navbar.component';\n+// import { NavbarComponent } from './navbar/navbar.component';\n \n @Component({\n   selector: 'app-root',\n   templateUrl: './app.component.html',\n@@ -11,9 +11,9 @@\n   title = 'Bootstrap';\n   num=0;\n   str=\"\";\n   str2=this.str.length;\n-    currDate= new Date()\n+  currDate= new Date()\n \n   onClickMi(){\n     // this.num++;\n \n@@ -22,9 +22,24 @@\n     onClickAd(){\n \n   }\n \n+  newProduct: Product = {\n+    name:'',\n+    description:'',\n+    price:0,\n+    img:'../../assets/images/Iphone.webp'\n+  }\n \n+onSubmit(){\n+  this.products.push(this.newProduct);\n+  this.newProduct={\n+    name:'',\n+    description:'',\n+    price:0,\n+    img:'../../assets/images/Iphone.webp'\n+  }\n+}\n \n   // onInput(event:any){\n \n     // if(event.data==null){\n"
+                },
+                {
+                    "date": 1757851141619,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,24 +22,9 @@\n     onClickAd(){\n \n   }\n \n-  newProduct: Product = {\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n-  }\n \n-onSubmit(){\n-  this.products.push(this.newProduct);\n-  this.newProduct={\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n-  }\n-}\n \n   // onInput(event:any){\n \n     // if(event.data==null){\n"
+                },
+                {
+                    "date": 1757851416797,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,10 +22,29 @@\n     onClickAd(){\n \n   }\n \n+  products : Product[] = [\n+{\n+  name: \"I PhONe 15 pro\",\n+  description : \"This is a very costly phone\",\n+  price : 90000,\n+  img: \"../../assets/images/Iphone.webp\"\n+},\n+{\n+  name: \"ReDmi nOte 13 pro plus\",\n+  description : \"This is a very cheap phone\",\n+  price : 34000,\n+  img: \"../../assets/images/Redmi.jpeg\"\n+},\n+{\n+  name: \"SamsUng S24 UlTra\",\n+  description : \"This is a very costly phone\",\n+  price : 120000,\n+  img: \"../../assets/images/Samsung.avif\"\n+}\n+]\n \n-\n   // onInput(event:any){\n \n     // if(event.data==null){\n     //   this.str+=\"\";\n"
+                },
+                {
+                    "date": 1757851427472,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n import { Component } from '@angular/core';\n+import\n import { NgModel } from '@angular/forms';\n // import { NavbarComponent } from './navbar/navbar.component';\n \n @Component({\n@@ -22,9 +23,9 @@\n     onClickAd(){\n \n   }\n \n-  products : Product[] = [\n+  prods : Product[] = [\n {\n   name: \"I PhONe 15 pro\",\n   description : \"This is a very costly phone\",\n   price : 90000,\n"
+                },
+                {
+                    "date": 1757851433726,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import { Component } from '@angular/core';\n-import\n+import { Product } from './product.model';\n import { NgModel } from '@angular/forms';\n // import { NavbarComponent } from './navbar/navbar.component';\n \n @Component({\n"
+                },
+                {
+                    "date": 1757851971564,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,10 +12,10 @@\n   title = 'Bootstrap';\n   num=0;\n   str=\"\";\n   str2=this.str.length;\n-  currDate= new Date()\n \n+\n   onClickMi(){\n     // this.num++;\n \n   }\n"
+                },
+                {
+                    "date": 1758374214516,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -64,5 +64,7 @@\n   //       if(this.str2--){\n   //       this.num--;\n   //     }\n   //   }\n+\n+  ad\n }\n"
+                },
+                {
+                    "date": 1758374223930,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,70 @@\n+import { Component } from '@angular/core';\n+import { Product } from './product.model';\n+import { NgModel } from '@angular/forms';\n+// import { NavbarComponent } from './navbar/navbar.component';\n+\n+@Component({\n+  selector: 'app-root',\n+  templateUrl: './app.component.html',\n+  styleUrls: ['./app.component.css']\n+})\n+export class AppComponent {\n+  title = 'Bootstrap';\n+  num=0;\n+  str=\"\";\n+  str2=this.str.length;\n+\n+\n+  onClickMi(){\n+    // this.num++;\n+\n+  }\n+\n+    onClickAd(){\n+\n+  }\n+\n+  prods : Product[] = [\n+{\n+  name: \"I PhONe 15 pro\",\n+  description : \"This is a very costly phone\",\n+  price : 90000,\n+  img: \"../../assets/images/Iphone.webp\"\n+},\n+{\n+  name: \"ReDmi nOte 13 pro plus\",\n+  description : \"This is a very cheap phone\",\n+  price : 34000,\n+  img: \"../../assets/images/Redmi.jpeg\"\n+},\n+{\n+  name: \"SamsUng S24 UlTra\",\n+  description : \"This is a very costly phone\",\n+  price : 120000,\n+  img: \"../../assets/images/Samsung.avif\"\n+}\n+]\n+\n+  // onInput(event:any){\n+\n+    // if(event.data==null){\n+    //   this.str+=\"\";\n+    // }\n+    // else{\n+    // this.str+=event.data;\n+    // console.log(this.str);\n+    // }\n+  // }\n+\n+  //   ngModel(){\n+  //     console.log(this.str2);\n+  //       if(this.str2++){\n+  //     this.num++;\n+  // }\n+  //       if(this.str2--){\n+  //       this.num--;\n+  //     }\n+  //   }\n+\n+  addProduct\n+}\n"
+                },
+                {
+                    "date": 1758374229931,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -65,76 +65,8 @@\n   //       this.num--;\n   //     }\n   //   }\n \n-  addProduct\n-}\n-import { Component } from '@angular/core';\n-import { Product } from './product.model';\n-import { NgModel } from '@angular/forms';\n-// import { NavbarComponent } from './navbar/navbar.component';\n-\n-@Component({\n-  selector: 'app-root',\n-  templateUrl: './app.component.html',\n-  styleUrls: ['./app.component.css']\n-})\n-export class AppComponent {\n-  title = 'Bootstrap';\n-  num=0;\n-  str=\"\";\n-  str2=this.str.length;\n-\n-\n-  onClickMi(){\n-    // this.num++;\n-\n+  addProduct={\n+    console.log(first)\n   }\n-\n-    onClickAd(){\n-\n-  }\n-\n-  prods : Product[] = [\n-{\n-  name: \"I PhONe 15 pro\",\n-  description : \"This is a very costly phone\",\n-  price : 90000,\n-  img: \"../../assets/images/Iphone.webp\"\n-},\n-{\n-  name: \"ReDmi nOte 13 pro plus\",\n-  description : \"This is a very cheap phone\",\n-  price : 34000,\n-  img: \"../../assets/images/Redmi.jpeg\"\n-},\n-{\n-  name: \"SamsUng S24 UlTra\",\n-  description : \"This is a very costly phone\",\n-  price : 120000,\n-  img: \"../../assets/images/Samsung.avif\"\n }\n-]\n-\n-  // onInput(event:any){\n-\n-    // if(event.data==null){\n-    //   this.str+=\"\";\n-    // }\n-    // else{\n-    // this.str+=event.data;\n-    // console.log(this.str);\n-    // }\n-  // }\n-\n-  //   ngModel(){\n-  //     console.log(this.str2);\n-  //       if(this.str2++){\n-  //     this.num++;\n-  // }\n-  //       if(this.str2--){\n-  //       this.num--;\n-  //     }\n-  //   }\n-\n-  ad\n-}\n"
+                },
+                {
+                    "date": 1758374237297,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -66,7 +66,7 @@\n   //     }\n   //   }\n \n   addProduct={\n-    console.log(first)\n+    console.log(\"hey\")\n   }\n }\n"
+                },
+                {
+                    "date": 1758374250980,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -65,8 +65,8 @@\n   //       this.num--;\n   //     }\n   //   }\n \n-  addProduct={\n+  addProduct({\n     console.log(\"hey\")\n   }\n }\n"
+                },
+                {
+                    "date": 1758374312449,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -65,8 +65,8 @@\n   //       this.num--;\n   //     }\n   //   }\n \n-  addProduct({\n+  addProduct(data:product){\n     console.log(\"hey\")\n   }\n }\n"
+                },
+                {
+                    "date": 1758374317641,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -65,8 +65,8 @@\n   //       this.num--;\n   //     }\n   //   }\n \n-  addProduct(data:product){\n+  addProduct(data:Product){\n     console.log(\"hey\")\n   }\n }\n"
+                },
+                {
+                    "date": 1758374359694,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -65,8 +65,8 @@\n   //       this.num--;\n   //     }\n   //   }\n \n-  addProduct(data:Product){\n+  addProduct(event:Product){\n     console.log(\"hey\")\n   }\n }\n"
+                },
+                {
+                    "date": 1758374365512,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -66,7 +66,7 @@\n   //     }\n   //   }\n \n   addProduct(event:Product){\n-    console.log(\"hey\")\n+    console.log(event)\n   }\n }\n"
+                },
+                {
+                    "date": 1758374402700,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -66,7 +66,8 @@\n   //     }\n   //   }\n \n   addProduct(event:Product){\n-    console.log(event)\n+    // console.log(event)\n+    \n   }\n }\n"
+                },
+                {
+                    "date": 1758374410918,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -67,7 +67,7 @@\n   //   }\n \n   addProduct(event:Product){\n     // console.log(event)\n-    \n+    this.prods.push\n   }\n }\n"
+                },
+                {
+                    "date": 1758377804075,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,28 +23,28 @@\n     onClickAd(){\n \n   }\n \n-  prods : Product[] = [\n-{\n-  name: \"I PhONe 15 pro\",\n-  description : \"This is a very costly phone\",\n-  price : 90000,\n-  img: \"../../assets/images/Iphone.webp\"\n-},\n-{\n-  name: \"ReDmi nOte 13 pro plus\",\n-  description : \"This is a very cheap phone\",\n-  price : 34000,\n-  img: \"../../assets/images/Redmi.jpeg\"\n-},\n-{\n-  name: \"SamsUng S24 UlTra\",\n-  description : \"This is a very costly phone\",\n-  price : 120000,\n-  img: \"../../assets/images/Samsung.avif\"\n-}\n-]\n+//   prods : Product[] = [\n+// {\n+//   name: \"I PhONe 15 pro\",\n+//   description : \"This is a very costly phone\",\n+//   price : 90000,\n+//   img: \"../../assets/images/Iphone.webp\"\n+// },\n+// {\n+//   name: \"ReDmi nOte 13 pro plus\",\n+//   description : \"This is a very cheap phone\",\n+//   price : 34000,\n+//   img: \"../../assets/images/Redmi.jpeg\"\n+// },\n+// {\n+//   name: \"SamsUng S24 UlTra\",\n+//   description : \"This is a very costly phone\",\n+//   price : 120000,\n+//   img: \"../../assets/images/Samsung.avif\"\n+// }\n+// ]\n \n   // onInput(event:any){\n \n     // if(event.data==null){\n@@ -67,7 +67,7 @@\n   //   }\n \n   addProduct(event:Product){\n     // console.log(event)\n-    this.prods.push\n+    this.prods.push(event);\n   }\n }\n"
+                },
+                {
+                    "date": 1758377830315,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,28 +23,28 @@\n     onClickAd(){\n \n   }\n \n-//   prods : Product[] = [\n-// {\n-//   name: \"I PhONe 15 pro\",\n-//   description : \"This is a very costly phone\",\n-//   price : 90000,\n-//   img: \"../../assets/images/Iphone.webp\"\n-// },\n-// {\n-//   name: \"ReDmi nOte 13 pro plus\",\n-//   description : \"This is a very cheap phone\",\n-//   price : 34000,\n-//   img: \"../../assets/images/Redmi.jpeg\"\n-// },\n-// {\n-//   name: \"SamsUng S24 UlTra\",\n-//   description : \"This is a very costly phone\",\n-//   price : 120000,\n-//   img: \"../../assets/images/Samsung.avif\"\n-// }\n-// ]\n+  prods : Product[] = [\n+{\n+  name: \"I PhONe 15 pro\",\n+  description : \"This is a very costly phone\",\n+  price : 90000,\n+  img: \"../../assets/images/Iphone.webp\"\n+},\n+{\n+  name: \"ReDmi nOte 13 pro plus\",\n+  description : \"This is a very cheap phone\",\n+  price : 34000,\n+  img: \"../../assets/images/Redmi.jpeg\"\n+},\n+{\n+  name: \"SamsUng S24 UlTra\",\n+  description : \"This is a very costly phone\",\n+  price : 120000,\n+  img: \"../../assets/images/Samsung.avif\"\n+}\n+]\n \n   // onInput(event:any){\n \n     // if(event.data==null){\n"
+                },
+                {
+                    "date": 1758377856565,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,28 +23,28 @@\n     onClickAd(){\n \n   }\n \n-  prods : Product[] = [\n-{\n-  name: \"I PhONe 15 pro\",\n-  description : \"This is a very costly phone\",\n-  price : 90000,\n-  img: \"../../assets/images/Iphone.webp\"\n-},\n-{\n-  name: \"ReDmi nOte 13 pro plus\",\n-  description : \"This is a very cheap phone\",\n-  price : 34000,\n-  img: \"../../assets/images/Redmi.jpeg\"\n-},\n-{\n-  name: \"SamsUng S24 UlTra\",\n-  description : \"This is a very costly phone\",\n-  price : 120000,\n-  img: \"../../assets/images/Samsung.avif\"\n-}\n-]\n+//   prods : Product[] = [\n+// {\n+//   name: \"I PhONe 15 pro\",\n+//   description : \"This is a very costly phone\",\n+//   price : 90000,\n+//   img: \"../../assets/images/Iphone.webp\"\n+// },\n+// {\n+//   name: \"ReDmi nOte 13 pro plus\",\n+//   description : \"This is a very cheap phone\",\n+//   price : 34000,\n+//   img: \"../../assets/images/Redmi.jpeg\"\n+// },\n+// {\n+//   name: \"SamsUng S24 UlTra\",\n+//   description : \"This is a very costly phone\",\n+//   price : 120000,\n+//   img: \"../../assets/images/Samsung.avif\"\n+// }\n+// ]\n \n   // onInput(event:any){\n \n     // if(event.data==null){\n"
+                },
+                {
+                    "date": 1758377866687,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -65,9 +65,9 @@\n   //       this.num--;\n   //     }\n   //   }\n \n-  addProduct(event:Product){\n-    // console.log(event)\n-    this.prods.push(event);\n-  }\n+  // addProduct(event:Product){\n+  //   // console.log(event)\n+  //   this.prods.push(event);\n+  // }\n }\n"
+                },
+                {
+                    "date": 1758377888088,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,11 +19,11 @@\n     // this.num++;\n \n   }\n \n-    onClickAd(){\n+  //   onClickAd(){\n \n-  }\n+  // }\n \n //   prods : Product[] = [\n // {\n //   name: \"I PhONe 15 pro\",\n"
+                },
+                {
+                    "date": 1758978607029,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,12 +14,12 @@\n   str=\"\";\n   str2=this.str.length;\n \n \n-  onClickMi(){\n+  // onClickMi(){\n     // this.num++;\n \n-  }\n+  // }\n \n   //   onClickAd(){\n \n   // }\n@@ -69,5 +69,7 @@\n   // addProduct(event:Product){\n   //   // console.log(event)\n   //   this.prods.push(event);\n   // }\n+\n+  \n }\n"
+                },
+                {
+                    "date": 1758978663370,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -70,6 +70,6 @@\n   //   // console.log(event)\n   //   this.prods.push(event);\n   // }\n \n-  \n+  con\n }\n"
+                },
+                {
+                    "date": 1758978668903,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -70,6 +70,6 @@\n   //   // console.log(event)\n   //   this.prods.push(event);\n   // }\n \n-  con\n+  constructor(){}\n }\n"
+                },
+                {
+                    "date": 1758978675789,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -70,6 +70,9 @@\n   //   // console.log(event)\n   //   this.prods.push(event);\n   // }\n \n-  constructor(){}\n+  constructor(){\n+\n+    const\n+  }\n }\n"
+                },
+                {
+                    "date": 1758978682914,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -72,7 +72,7 @@\n   // }\n \n   constructor(){\n \n-    const\n+    const obs$ = new \n   }\n }\n"
+                },
+                {
+                    "date": 1758978693098,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n import { Component } from '@angular/core';\n import { Product } from './product.model';\n import { NgModel } from '@angular/forms';\n+import { Observable } from 'rxjs';\n // import { NavbarComponent } from './navbar/navbar.component';\n \n @Component({\n   selector: 'app-root',\n@@ -72,7 +73,7 @@\n   // }\n \n   constructor(){\n \n-    const obs$ = new \n+    const obs$ = new Observable(observs)\n   }\n }\n"
+                },
+                {
+                    "date": 1758978699624,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -73,7 +73,7 @@\n   // }\n \n   constructor(){\n \n-    const obs$ = new Observable(observs)\n+    const obs$ = new Observable(observable())\n   }\n }\n"
+                },
+                {
+                    "date": 1758978709616,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -73,7 +73,7 @@\n   // }\n \n   constructor(){\n \n-    const obs$ = new Observable(observable())\n+    const obs$ = new Observable(observable(obs))\n   }\n }\n"
+                },
+                {
+                    "date": 1758978716691,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -73,7 +73,7 @@\n   // }\n \n   constructor(){\n \n-    const obs$ = new Observable(observable())\n+    const obs$ = new Observable(observable=>)\n   }\n }\n"
+                },
+                {
+                    "date": 1758978732888,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -74,8 +74,8 @@\n \n   constructor(){\n \n     const obs$ = new Observable(observable=>{\n-      observer\n+      ResizeObserver.ne\n     })\n   }\n }\n"
+                }
+            ],
+            "date": 1757772050362,
+            "name": "Commit-0",
+            "content": "import { Component } from '@angular/core';\nimport { NgModel } from '@angular/forms';\nimport {}\n\n@Component({\n  selector: 'app-root',\n  templateUrl: './app.component.html',\n  styleUrls: ['./app.component.css']\n})\nexport class AppComponent {\n  title = 'Bootstrap';\n  num=0;\n  str=\"\";\n  str2=this.str.length;\n\n  onClickMi(){\n    // this.num++;\n\n  }\n\n    onClickAd(){\n\n  }\n\n\n\n  // onInput(event:any){\n\n    // if(event.data==null){\n    //   this.str+=\"\";\n    // }\n    // else{\n    // this.str+=event.data;\n    // console.log(this.str);\n    // }\n  // }\n\n  //   ngModel(){\n  //     console.log(this.str2);\n  //       if(this.str2++){\n  //     this.num++;\n  // }\n  //       if(this.str2--){\n  //       this.num--;\n  //     }\n  //   }\n}\n"
+        }
+    ]
+}

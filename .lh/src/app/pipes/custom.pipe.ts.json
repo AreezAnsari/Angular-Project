@@ -1,0 +1,50 @@
+{
+    "sourceFile": "src/app/pipes/custom.pipe.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 8,
+            "patches": [
+                {
+                    "date": 1757773692440,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1757773706906,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import { Pipe, PipeTransform } from '@angular/core';\n \n @Pipe({\n-  name: 'custom'\n+  name: 'customPipe'\n })\n export class CustomPipe implements PipeTransform {\n \n   transform(value: unknown, ...args: unknown[]): any {\n"
+                },
+                {
+                    "date": 1757773772153,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n   name: 'customPipe'\n })\n export class CustomPipe implements PipeTransform {\n \n-  transform(value: unknown, ...args: unknown[]): any {\n+  transform(value: any, ...args: unknown[]): any {\n     return null;\n   }\n \n }\n"
+                },
+                {
+                    "date": 1757773785476,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,9 @@\n   name: 'customPipe'\n })\n export class CustomPipe implements PipeTransform {\n \n-  transform(value: any, ...args: unknown[]): any {\n+  transform(value: Produc, ...args: unknown[]): any {\n     return null;\n   }\n \n }\n"
+                },
+                {
+                    "date": 1757773823948,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,9 +4,10 @@\n   name: 'customPipe'\n })\n export class CustomPipe implements PipeTransform {\n \n-  transform(value: Produc, ...args: unknown[]): any {\n+  transform(value: Product[], ...args: unknown[]): any {\n+    const filteredProfuc\n     return null;\n   }\n \n }\n"
+                },
+                {
+                    "date": 1757773832561,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n })\n export class CustomPipe implements PipeTransform {\n \n   transform(value: Product[], ...args: unknown[]): any {\n-    const filteredProfuc\n+    const filteredProducts = v\n     return null;\n   }\n \n }\n"
+                },
+                {
+                    "date": 1757773837942,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n })\n export class CustomPipe implements PipeTransform {\n \n   transform(value: Product[], ...args: unknown[]): any {\n-    const filteredProducts = v\n+    const filteredProducts = value;\n     return null;\n   }\n \n }\n"
+                },
+                {
+                    "date": 1757773842988,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n })\n export class CustomPipe implements PipeTransform {\n \n   transform(value: Product[], ...args: unknown[]): any {\n-    const filteredProducts = value.fil\n+    const filteredProducts = value.filter\n     return null;\n   }\n \n }\n"
+                },
+                {
+                    "date": 1757773950918,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n export class CustomPipe implements PipeTransform {\n \n   transform(value: Product[], ...args: unknown[]): any {\n     const filteredProducts = value.filter((product : Product)=>{\n-      \n+      return \n     })\n     return null;\n   }\n \n"
+                }
+            ],
+            "date": 1757773692440,
+            "name": "Commit-0",
+            "content": "import { Pipe, PipeTransform } from '@angular/core';\n\n@Pipe({\n  name: 'custom'\n})\nexport class CustomPipe implements PipeTransform {\n\n  transform(value: unknown, ...args: unknown[]): any {\n    return null;\n  }\n\n}\n"
+        }
+    ]
+}

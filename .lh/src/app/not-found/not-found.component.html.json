@@ -1,0 +1,30 @@
+{
+    "sourceFile": "src/app/not-found/not-found.component.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1759654333544,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1759654609709,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-<section class=\"page_404\">\n+<body class=\"page_404\">\n \t<div class=\"container\">\n \t\t<div class=\"row\">\n \t\t<div class=\"col-sm-12 \">\n \t\t<div class=\"col-sm-10 col-sm-offset-1  text-center\">\n@@ -21,5 +21,5 @@\n \t\t</div>\n \t\t</div>\n \t\t</div>\n \t</div>\n-</section>\n+</body>\n"
+                },
+                {
+                    "date": 1759654623086,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-<body class=\"page_404\">\n+<section class=\"page_404\">\n \t<div class=\"container\">\n \t\t<div class=\"row\">\n \t\t<div class=\"col-sm-12 \">\n \t\t<div class=\"col-sm-10 col-sm-offset-1  text-center\">\n@@ -21,5 +21,5 @@\n \t\t</div>\n \t\t</div>\n \t\t</div>\n \t</div>\n-</body>\n+</section>\n"
+                },
+                {
+                    "date": 1759654702095,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,25 +1,11 @@\n-<section class=\"page_404\">\n-\t<div class=\"container\">\n-\t\t<div class=\"row\">\n-\t\t<div class=\"col-sm-12 \">\n-\t\t<div class=\"col-sm-10 col-sm-offset-1  text-center\">\n-\t\t<div class=\"four_zero_four_bg\">\n-\t\t\t<h1 class=\"text-center \">404</h1>\n+  <section class=\"page_404\">\n+    <div class=\"four_zero_four_bg\">\n+      <h1>404</h1>\n+    </div>\n \n-\n-\t\t</div>\n-\n-\t\t<div class=\"contant_box_404\">\n-\t\t<h3 class=\"h2\">\n-\t\tLook like you're lost\n-\t\t</h3>\n-\n-\t\t<p>the page you are looking for not avaible!</p>\n-\n-\t\t<a href=\"\" class=\"link_404\">Go to Home</a>\n-\t</div>\n-\t\t</div>\n-\t\t</div>\n-\t\t</div>\n-\t</div>\n-</section>\n+    <div class=\"contant_box_404\">\n+      <h3>Looks like you're lost</h3>\n+      <p>The page you are looking for is not available!</p>\n+      <a href=\"/\" class=\"link_404\">Go to Home</a>\n+    </div>\n+  </section>\n"
+                }
+            ],
+            "date": 1759654333544,
+            "name": "Commit-0",
+            "content": "<section class=\"page_404\">\n\t<div class=\"container\">\n\t\t<div class=\"row\">\n\t\t<div class=\"col-sm-12 \">\n\t\t<div class=\"col-sm-10 col-sm-offset-1  text-center\">\n\t\t<div class=\"four_zero_four_bg\">\n\t\t\t<h1 class=\"text-center \">404</h1>\n\n\n\t\t</div>\n\n\t\t<div class=\"contant_box_404\">\n\t\t<h3 class=\"h2\">\n\t\tLook like you're lost\n\t\t</h3>\n\n\t\t<p>the page you are looking for not avaible!</p>\n\n\t\t<a href=\"\" class=\"link_404\">Go to Home</a>\n\t</div>\n\t\t</div>\n\t\t</div>\n\t\t</div>\n\t</div>\n</section>\n"
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "sourceFile": "src/app/pipes/filter-products.pipe.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 7,
+            "patches": [
+                {
+                    "date": 1757845809423,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1757845821588,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,16 @@\n   name: 'filterProducts'\n })\n export class FilterProductsPipe implements PipeTransform {\n \n-  transform(value: unknown, ...args: unknown[]): unknown {\n-    return null;\n+  transform(value: Product[], ...args: any[]): any {\n+    // console.log(args[0]);\n+\n+    const filteredProducts = value.filter((product : Product)=>{\n+      // console.log(product.name);\n+\n+      return product.name.toLowerCase().includes(args[0].toLowerCase());\n+    })\n+    return filteredProducts;\n   }\n \n }\n"
+                },
+                {
+                    "date": 1757845933759,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n   name: 'filterProducts'\n })\n export class FilterProductsPipe implements PipeTransform {\n \n-  transform(value: Product[], ...args: any[]): any {\n+  transform(value: Product[], ...args: unknown[]): any {\n     // console.log(args[0]);\n \n     const filteredProducts = value.filter((product : Product)=>{\n       // console.log(product.name);\n"
+                },
+                {
+                    "date": 1757845971726,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n   name: 'filterProducts'\n })\n export class FilterProductsPipe implements PipeTransform {\n \n-  transform(value: Product[], ...args: unknown[]): any {\n+  transform(value: Product[], ...args: unknown[]): Product[] {\n     // console.log(args[0]);\n \n     const filteredProducts = value.filter((product : Product)=>{\n       // console.log(product.name);\n"
+                },
+                {
+                    "date": 1757845983430,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,8 +6,9 @@\n })\n export class FilterProductsPipe implements PipeTransform {\n \n   transform(value: Product[], ...args: unknown[]): Product[] {\n+    \n     // console.log(args[0]);\n \n     const filteredProducts = value.filter((product : Product)=>{\n       // console.log(product.name);\n"
+                },
+                {
+                    "date": 1757845991617,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n })\n export class FilterProductsPipe implements PipeTransform {\n \n   transform(value: Product[], ...args: unknown[]): Product[] {\n-    \n+    const typed = args\n     // console.log(args[0]);\n \n     const filteredProducts = value.filter((product : Product)=>{\n       // console.log(product.name);\n"
+                },
+                {
+                    "date": 1757846006828,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n   name: 'filterProducts'\n })\n export class FilterProductsPipe implements PipeTransform {\n \n-  transform(value: Product[], ...args: unknown[]): Product[] {\n+  transform(value: Product[], ...args: any[]): Product[] {\n     const typed = args[0];\n     // console.log(args[0]);\n \n     const filteredProducts = value.filter((product : Product)=>{\n"
+                },
+                {
+                    "date": 1757846166916,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,9 +9,9 @@\n   transform(value: Product[], ...args: any[]): Product[] {\n     const typed : string = args[0];\n     // console.log(args[0]);\n \n-    const filteredProducts = value.filter((product=>{\n+    const filteredProducts = value.filter(product=>{\n       // console.log(product.name);\n       return product.name.toLowerCase().includes(typed.toLowerCase());\n     })\n     return filteredProducts;\n"
+                }
+            ],
+            "date": 1757845809423,
+            "name": "Commit-0",
+            "content": "import { Pipe, PipeTransform } from '@angular/core';\nimport { Product } from '../product.model';\n\n@Pipe({\n  name: 'filterProducts'\n})\nexport class FilterProductsPipe implements PipeTransform {\n\n  transform(value: unknown, ...args: unknown[]): unknown {\n    return null;\n  }\n\n}\n"
+        }
+    ]
+}

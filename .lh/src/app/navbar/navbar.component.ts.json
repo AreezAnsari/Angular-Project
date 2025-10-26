@@ -1,0 +1,42 @@
+{
+    "sourceFile": "src/app/navbar/navbar.component.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 6,
+            "patches": [
+                {
+                    "date": 1757771475104,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1757771481332,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n   templateUrl: './navbar.component.html',\n   styleUrls: ['./navbar.component.css']\n })\n export class NavbarComponent {\n-Title = \n+  \n }\n"
+                },
+                {
+                    "date": 1757771487089,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,6 @@\n   templateUrl: './navbar.component.html',\n   styleUrls: ['./navbar.component.css']\n })\n export class NavbarComponent {\n-  \n+  title = \"Ecomm\"\n }\n"
+                },
+                {
+                    "date": 1757771492723,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,6 +5,7 @@\n   templateUrl: './navbar.component.html',\n   styleUrls: ['./navbar.component.css']\n })\n export class NavbarComponent {\n-  title = \"Ecomm\"\n+  title = \"Ecommerce\",\n+  \n }\n"
+                },
+                {
+                    "date": 1757771505875,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,6 +6,7 @@\n   styleUrls: ['./navbar.component.css']\n })\n export class NavbarComponent {\n   title = \"Ecommerce\",\n+\n   \n }\n"
+                },
+                {
+                    "date": 1757771512746,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,6 +6,6 @@\n   styleUrls: ['./navbar.component.css']\n })\n export class NavbarComponent {\n   title = \"Ecommerce\",\n-  \n+  currDate\n }\n"
+                },
+                {
+                    "date": 1757771521087,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,6 +6,6 @@\n   styleUrls: ['./navbar.component.css']\n })\n export class NavbarComponent {\n   title = \"Ecommerce\",\n-  currDate:\"sjas0\"\n+  currDate:\"sjas\"\n }\n"
+                }
+            ],
+            "date": 1757771475104,
+            "name": "Commit-0",
+            "content": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-navbar',\n  templateUrl: './navbar.component.html',\n  styleUrls: ['./navbar.component.css']\n})\nexport class NavbarComponent {\nTitle = \n}\n"
+        }
+    ]
+}

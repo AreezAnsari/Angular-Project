@@ -1,0 +1,26 @@
+{
+    "sourceFile": "src/app/add-products/add-products.component.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1757851790820,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1757851815235,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,12 @@\n-\n+<p class=\"d-inline-flex gap-1\">\n+  <a class=\"btn btn-primary\" data-bs-toggle=\"collapse\" href=\"#collapseExample\" role=\"button\" aria-expanded=\"false\" aria-controls=\"collapseExample\">\n+    Add Products\n+  </a>\n+  <button class=\"btn btn-primary\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#collapseExample\" aria-expanded=\"false\" aria-controls=\"collapseExample\">\n+    Button with data-bs-target\n+  </button>\n+</p>\n <div class=\"collapse\" id=\"collapseExample\">\n <form>\n   <div class=\"mb-3\">\n     <label for=\"exampleInputEmail1\" class=\"form-label\">Name</label>\n"
+                },
+                {
+                    "date": 1758371781410,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-<p class=\"d-inline-flex gap-1\">\n+<!-- <p class=\"d-inline-flex gap-1\">\n   <a class=\"btn btn-primary\" data-bs-toggle=\"collapse\" href=\"#collapseExample\" role=\"button\" aria-expanded=\"false\" aria-controls=\"collapseExample\">\n     Add Products\n   </a>\n   <button class=\"btn btn-primary\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#collapseExample\" aria-expanded=\"false\" aria-controls=\"collapseExample\">\n@@ -21,5 +21,5 @@\n     <input name=\"price\" [(ngModel)]=\"newProduct.price\" type=\"number\" class=\"form-control\" id=\"exampleCheck1\">\n   </div>\n   <button (click)=\"onSubmit()\" type=\"submit\" class=\"btn btn-primary\">Submit</button>\n </form>\n-</div>\n+</div> -->\n"
+                }
+            ],
+            "date": 1757851790820,
+            "name": "Commit-0",
+            "content": "\n<div class=\"collapse\" id=\"collapseExample\">\n<form>\n  <div class=\"mb-3\">\n    <label for=\"exampleInputEmail1\" class=\"form-label\">Name</label>\n    <input name=\"name\" [(ngModel)]=\"newProduct.name\" type=\"email\" class=\"form-control\" id=\"exampleInputEmail1\" aria-describedby=\"emailHelp\">\n  </div>\n  <div class=\"mb-3\">\n    <label for=\"exampleInputPassword1\" class=\"form-label\">Description</label>\n    <input name=\"description\" [(ngModel)]=\"newProduct.description\" type=\"password\" class=\"form-control\" id=\"exampleInputPassword1\">\n  </div>\n  <div class=\"mb-3\">\n    <label for=\"exampleCheck1\">Price</label>\n    <input name=\"price\" [(ngModel)]=\"newProduct.price\" type=\"number\" class=\"form-control\" id=\"exampleCheck1\">\n  </div>\n  <button (click)=\"onSubmit()\" type=\"submit\" class=\"btn btn-primary\">Submit</button>\n</form>\n</div>\n"
+        }
+    ]
+}

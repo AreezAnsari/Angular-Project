@@ -1,0 +1,50 @@
+{
+    "sourceFile": "src/app/app.module.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 8,
+            "patches": [
+                {
+                    "date": 1757241076786,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1757846669521,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,17 +3,23 @@\n \n import { AppComponent } from './app.component';\n import { FormsModule } from '@angular/forms';\n import { CardsComponent } from './cards/cards.component';\n+import { NavbarComponent } from './navbar/navbar.component';\n+import { CustomPipe } from './pipes/custom.pipe';\n+import { FilterProductsPipe } from './pipes/filter-products.pipe';\n \n @NgModule({\n   declarations: [\n     AppComponent,\n-    CardsComponent\n+    CardsComponent,\n+    NavbarComponent,\n+    CustomPipe,\n+    FilterProductsPipe\n   ],\n   imports: [\n     BrowserModule,\n-    FormsModule,\n+    FormsModule\n   ],\n   providers: [],\n   bootstrap: [AppComponent]\n })\n"
+                },
+                {
+                    "date": 1758983826689,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,20 +6,25 @@\n import { CardsComponent } from './cards/cards.component';\n import { NavbarComponent } from './navbar/navbar.component';\n import { CustomPipe } from './pipes/custom.pipe';\n import { FilterProductsPipe } from './pipes/filter-products.pipe';\n+import { AddProductsComponent } from './add-products/add-products.component';\n+import { FooterComponent } from './footer/footer.component';\n \n @NgModule({\n   declarations: [\n     AppComponent,\n     CardsComponent,\n     NavbarComponent,\n     CustomPipe,\n-    FilterProductsPipe\n+    FilterProductsPipe,\n+    AddProductsComponent,\n+    FooterComponent\n   ],\n   imports: [\n     BrowserModule,\n-    FormsModule\n+    FormsModule,\n+    http\n   ],\n   providers: [],\n   bootstrap: [AppComponent]\n })\n"
+                },
+                {
+                    "date": 1758983833776,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,9 +22,9 @@\n   ],\n   imports: [\n     BrowserModule,\n     FormsModule,\n-    http\n+    HttpClientModule\n   ],\n   providers: [],\n   bootstrap: [AppComponent]\n })\n"
+                },
+                {
+                    "date": 1758984319408,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,8 +8,9 @@\n import { CustomPipe } from './pipes/custom.pipe';\n import { FilterProductsPipe } from './pipes/filter-products.pipe';\n import { AddProductsComponent } from './add-products/add-products.component';\n import { FooterComponent } from './footer/footer.component';\n+imp\n \n @NgModule({\n   declarations: [\n     AppComponent,\n"
+                },
+                {
+                    "date": 1758984329130,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n import { CustomPipe } from './pipes/custom.pipe';\n import { FilterProductsPipe } from './pipes/filter-products.pipe';\n import { AddProductsComponent } from './add-products/add-products.component';\n import { FooterComponent } from './footer/footer.component';\n-imp\n+import {HttpCLientMofule}\n \n @NgModule({\n   declarations: [\n     AppComponent,\n"
+                },
+                {
+                    "date": 1758984336324,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n import { CustomPipe } from './pipes/custom.pipe';\n import { FilterProductsPipe } from './pipes/filter-products.pipe';\n import { AddProductsComponent } from './add-products/add-products.component';\n import { FooterComponent } from './footer/footer.component';\n-import {HttpCLientMofule}\n+import {HttpClientMofule} from \n \n @NgModule({\n   declarations: [\n     AppComponent,\n"
+                },
+                {
+                    "date": 1758984343072,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n import { CustomPipe } from './pipes/custom.pipe';\n import { FilterProductsPipe } from './pipes/filter-products.pipe';\n import { AddProductsComponent } from './add-products/add-products.component';\n import { FooterComponent } from './footer/footer.component';\n-import {HttpClientMofule} from ''\n+import {HttpClientMofule} from 'angular/'\n \n @NgModule({\n   declarations: [\n     AppComponent,\n"
+                },
+                {
+                    "date": 1758984434724,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,32 @@\n+import { NgModule } from '@angular/core';\n+import { BrowserModule } from '@angular/platform-browser';\n+\n+import { AppComponent } from './app.component';\n+import { FormsModule } from '@angular/forms';\n+import { CardsComponent } from './cards/cards.component';\n+import { NavbarComponent } from './navbar/navbar.component';\n+import { CustomPipe } from './pipes/custom.pipe';\n+import { FilterProductsPipe } from './pipes/filter-products.pipe';\n+import { AddProductsComponent } from './add-products/add-products.component';\n+import { FooterComponent } from './footer/footer.component';\n+import {HttpClientModule} from '.angular'\n+\n+@NgModule({\n+  declarations: [\n+    AppComponent,\n+    CardsComponent,\n+    NavbarComponent,\n+    CustomPipe,\n+    FilterProductsPipe,\n+    AddProductsComponent,\n+    FooterComponent\n+  ],\n+  imports: [\n+    BrowserModule,\n+    FormsModule,\n+    HttpClientModule\n+  ],\n+  providers: [],\n+  bootstrap: [AppComponent]\n+})\n+export class AppModule { }\n"
+                }
+            ],
+            "date": 1757241076786,
+            "name": "Commit-0",
+            "content": "import { NgModule } from '@angular/core';\nimport { BrowserModule } from '@angular/platform-browser';\n\nimport { AppComponent } from './app.component';\nimport { FormsModule } from '@angular/forms';\nimport { CardsComponent } from './cards/cards.component';\n\n@NgModule({\n  declarations: [\n    AppComponent,\n    CardsComponent\n  ],\n  imports: [\n    BrowserModule,\n    FormsModule,\n  ],\n  providers: [],\n  bootstrap: [AppComponent]\n})\nexport class AppModule { }\n"
+        }
+    ]
+}

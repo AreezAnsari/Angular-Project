@@ -1,0 +1,34 @@
+{
+    "sourceFile": "src/app/product.service.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1758377317398,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1758377331215,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,8 +3,27 @@\n @Injectable({\n   providedIn: 'root'\n })\n export class ProductService {\n+// prods : Product[] = [\n+// {\n+//   name: \"I PhONe 15 pro\",\n+//   description : \"This is a very costly phone\",\n+//   price : 90000,\n+//   img: \"../../assets/images/Iphone.webp\"\n+// },\n+// {\n+//   name: \"ReDmi nOte 13 pro plus\",\n+//   description : \"This is a very cheap phone\",\n+//   price : 34000,\n+//   img: \"../../assets/images/Redmi.jpeg\"\n+// },\n+// {\n+//   name: \"SamsUng S24 UlTra\",\n+//   description : \"This is a very costly phone\",\n+//   price : 120000,\n+//   img: \"../../assets/images/Samsung.avif\"\n+// }\n+// ]\n \n-\n   constructor() { }\n }\n"
+                },
+                {
+                    "date": 1758377686473,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,27 +3,27 @@\n @Injectable({\n   providedIn: 'root'\n })\n export class ProductService {\n-// prods : Product[] = [\n-// {\n-//   name: \"I PhONe 15 pro\",\n-//   description : \"This is a very costly phone\",\n-//   price : 90000,\n-//   img: \"../../assets/images/Iphone.webp\"\n-// },\n-// {\n-//   name: \"ReDmi nOte 13 pro plus\",\n-//   description : \"This is a very cheap phone\",\n-//   price : 34000,\n-//   img: \"../../assets/images/Redmi.jpeg\"\n-// },\n-// {\n-//   name: \"SamsUng S24 UlTra\",\n-//   description : \"This is a very costly phone\",\n-//   price : 120000,\n-//   img: \"../../assets/images/Samsung.avif\"\n-// }\n-// ]\n+prods : Product[] = [\n+{\n+  name: \"I PhONe 15 pro\",\n+  description : \"This is a very costly phone\",\n+  price : 90000,\n+  img: \"../../assets/images/Iphone.webp\"\n+},\n+{\n+  name: \"ReDmi nOte 13 pro plus\",\n+  description : \"This is a very cheap phone\",\n+  price : 34000,\n+  img: \"../../assets/images/Redmi.jpeg\"\n+},\n+{\n+  name: \"SamsUng S24 UlTra\",\n+  description : \"This is a very costly phone\",\n+  price : 120000,\n+  img: \"../../assets/images/Samsung.avif\"\n+}\n+]\n \n   constructor() { }\n }\n"
+                },
+                {
+                    "date": 1758377694376,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import { Injectable } from '@angular/core';\n-im\n+import\n \n @Injectable({\n   providedIn: 'root'\n })\n"
+                },
+                {
+                    "date": 1758984896113,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,30 @@\n+import { Injectable } from '@angular/core';\n+import { Product } from './product.model';\n+\n+@Injectable({\n+  providedIn: 'root'\n+})\n+export class ProductService {\n+prods : Product[] = [\n+// {\n+//   name: \"I PhONe 15 pro\",\n+//   description : \"This is a very costly phone\",\n+//   price : 90000,\n+//   img: \"../../assets/images/Iphone.webp\"\n+// },\n+// {\n+//   name: \"ReDmi nOte 13 pro plus\",\n+//   description : \"This is a very cheap phone\",\n+//   price : 34000,\n+//   img: \"../../assets/images/Redmi.jpeg\"\n+// },\n+// {\n+//   name: \"SamsUng S24 UlTra\",\n+//   description : \"This is a very costly phone\",\n+//   price : 120000,\n+//   img: \"../../assets/images/Samsung.avif\"\n+// }\n+// ]\n+\n+  constructor() { }\n+}\n"
+                }
+            ],
+            "date": 1758377317398,
+            "name": "Commit-0",
+            "content": "import { Injectable } from '@angular/core';\n\n@Injectable({\n  providedIn: 'root'\n})\nexport class ProductService {\n\n\n  constructor() { }\n}\n"
+        }
+    ]
+}

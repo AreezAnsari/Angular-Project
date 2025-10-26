@@ -1,0 +1,18 @@
+{
+    "sourceFile": "src/app/footer/footer.component.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1758372584347,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1758372584347,
+            "name": "Commit-0",
+            "content": "<!-- Footer -->\n<footer class=\"bg-dark text-light pt-4\">\n  <div class=\"container\">\n    <div class=\"row\">\n\n      <!-- About -->\n      <div class=\"col-md-4 mb-3\">\n        <h5>About Us</h5>\n        <p class=\"small\">\n          We provide quality products at the best prices. Customer satisfaction is our priority.\n        </p>\n      </div>\n\n      <!-- Quick Links -->\n      <div class=\"col-md-4 mb-3\">\n        <h5>Quick Links</h5>\n        <ul class=\"list-unstyled\">\n          <li><a href=\"#\" class=\"text-light text-decoration-none\">Home</a></li>\n          <li><a href=\"#\" class=\"text-light text-decoration-none\">Products</a></li>\n          <li><a href=\"#\" class=\"text-light text-decoration-none\">About</a></li>\n          <li><a href=\"#\" class=\"text-light text-decoration-none\">Contact</a></li>\n        </ul>\n      </div>\n\n      <!-- Contact -->\n      <div class=\"col-md-4 mb-3\">\n        <h5>Contact</h5>\n        <p class=\"small mb-1\">📍 123 Street, Bhiwandi, India</p>\n        <p class=\"small mb-1\">📞 +91 9876543210</p>\n        <p class=\"small\">✉ info@example.com</p>\n      </div>\n    </div>\n\n    <hr class=\"border-light\">\n\n    <!-- Copyright -->\n    <div class=\"text-center pb-3\">\n      <p class=\"mb-0 small\">&copy; 2025 YourWebsite. All rights reserved.</p>\n    </div>\n  </div>\n</footer>\n"
+        }
+    ]
+}

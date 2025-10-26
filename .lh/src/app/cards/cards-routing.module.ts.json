@@ -1,0 +1,26 @@
+{
+    "sourceFile": "src/app/cards/cards-routing.module.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1761397817230,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761397829264,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,12 @@\n import { NgModule } from '@angular/core';\n import { RouterModule, Routes } from '@angular/router';\n+import { CardsComponent } from './cards.component';\n \n const routes: Routes = [\n   {\n     path:'',\n-    component: CardsComponent\n+    component: CardsComponent,\n   },\n ];\n \n @NgModule({\n"
+                },
+                {
+                    "date": 1761397929852,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,14 @@\n import { NgModule } from '@angular/core';\n import { RouterModule, Routes } from '@angular/router';\n import { CardsComponent } from './cards.component';\n \n-const routes: Routes = [\n-  {\n-    path:'',\n-    component: CardsComponent,\n-  },\n-];\n+  const routes: Routes = [\n+    {\n+      path:'',\n+      component: CardsComponent,\n+    },\n+  ];\n \n @NgModule({\n   imports: [RouterModule.forChild(routes)],\n   exports: [RouterModule]\n"
+                }
+            ],
+            "date": 1761397817230,
+            "name": "Commit-0",
+            "content": "import { NgModule } from '@angular/core';\nimport { RouterModule, Routes } from '@angular/router';\n\nconst routes: Routes = [\n  {\n    path:'',\n    component: CardsComponent\n  },\n];\n\n@NgModule({\n  imports: [RouterModule.forChild(routes)],\n  exports: [RouterModule]\n})\nexport class CardsRoutingModule { }\n"
+        }
+    ]
+}

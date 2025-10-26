@@ -1,0 +1,34 @@
+{
+    "sourceFile": "src/app/not-found/not-found.component.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1759654340676,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1759654631230,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,5 @@\n \n-/*======================\n-    404 page\n-=======================*/\n-\n-\n .page_404{ padding:40px 0; background:#fff; font-family: 'Arvo', serif;\n }\n \n .page_404  img{ width:100%;}\n"
+                },
+                {
+                    "date": 1759654636924,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,9 +18,9 @@\n   .four_zero_four_bg h3{\n \t\t\t font-size:80px;\n \t\t\t }\n \n-\t\t\t .link_404{\n+\t\t\t .link_404{Q\n \tcolor: #fff!important;\n     padding: 10px 20px;\n     background: #39ac31;\n     margin: 20px 0;\n"
+                },
+                {
+                    "date": 1759654643393,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,11 +10,11 @@\n     background-position: center;\n  }\n \n \n- .four_zero_four_bg h1{\n- font-size:80px;\n- }\n+.four_zero_four_bg h1{\n+font-size:80px;\n+}\n \n   .four_zero_four_bg h3{\n       font-size:80px;\n       }\n"
+                },
+                {
+                    "date": 1759654744829,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n   padding: 40px 0;\n   background: #fff;\n   font-family: 'Arvo', serif;\n   min-height: 100vh;              /* 👈 full-page height */\n-  display: flex;\n+  display: flex;                  \n   align-items: center;            /* vertically center */\n   justify-content: center;        /* horizontally center */\n }\n \n"
+                }
+            ],
+            "date": 1759654340676,
+            "name": "Commit-0",
+            "content": "\n/*======================\n    404 page\n=======================*/\n\n\n.page_404{ padding:40px 0; background:#fff; font-family: 'Arvo', serif;\n}\n\n.page_404  img{ width:100%;}\n\n.four_zero_four_bg{\n\n background-image: url(https://cdn.dribbble.com/users/285475/screenshots/2083086/dribbble_1.gif);\n    height: 400px;\n    background-position: center;\n }\n\n\n .four_zero_four_bg h1{\n font-size:80px;\n }\n\n  .four_zero_four_bg h3{\n\t\t\t font-size:80px;\n\t\t\t }\n\n\t\t\t .link_404{\n\tcolor: #fff!important;\n    padding: 10px 20px;\n    background: #39ac31;\n    margin: 20px 0;\n    display: inline-block;}\n\t.contant_box_404{ margin-top:-50px;}\n"
+        }
+    ]
+}

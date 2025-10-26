@@ -1,0 +1,22 @@
+{
+    "sourceFile": "src/app/about-us/about-us.component.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1759651442298,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1759651602685,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,25 +2,30 @@\n   background-color: #f8f9fa;\n }\n \n .about-us h2 {\n+  font-size: 2rem;\n   color: #0d6efd;\n }\n \n .about-us img {\n   border-radius: 20px;\n-  transition: transform 0.3s ease;\n+  transition: transform 0.3s ease, box-shadow 0.3s ease;\n }\n \n .about-us img:hover {\n   transform: scale(1.03);\n+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);\n }\n \n .about-us p {\n   line-height: 1.7;\n   font-size: 1rem;\n }\n \n-.about-us ul li {\n-  margin-bottom: 8px;\n+.features p {\n   font-size: 0.95rem;\n }\n+\n+.btn-primary {\n+  border-radius: 30px;\n+}\n"
+                }
+            ],
+            "date": 1759651442298,
+            "name": "Commit-0",
+            "content": ".about-us {\n  background-color: #f8f9fa;\n}\n\n.about-us h2 {\n  color: #0d6efd;\n}\n\n.about-us img {\n  border-radius: 20px;\n  transition: transform 0.3s ease;\n}\n\n.about-us img:hover {\n  transform: scale(1.03);\n}\n\n.about-us p {\n  line-height: 1.7;\n  font-size: 1rem;\n}\n\n.about-us ul li {\n  margin-bottom: 8px;\n  font-size: 0.95rem;\n}\n"
+        }
+    ]
+}

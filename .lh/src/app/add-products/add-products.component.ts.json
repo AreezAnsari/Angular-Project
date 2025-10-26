@@ -1,0 +1,138 @@
+{
+    "sourceFile": "src/app/add-products/add-products.component.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 30,
+            "patches": [
+                {
+                    "date": 1757851237268,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1757851243660,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import { Component } from '@angular/core';\n-\n+imp\n @Component({\n   selector: 'app-add-products',\n   templateUrl: './add-products.component.html',\n   styleUrls: ['./add-products.component.css']\n"
+                },
+                {
+                    "date": 1757851250448,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import { Component } from '@angular/core';\n-imp\n+import { Product } from '../product.model';\n @Component({\n   selector: 'app-add-products',\n   templateUrl: './add-products.component.html',\n   styleUrls: ['./add-products.component.css']\n"
+                },
+                {
+                    "date": 1757851646435,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n \n onSubmit(){\n-  this.products.push(this.newProduct);\n+  // this.products.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758373164842,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,26 @@\n+import { Component } from '@angular/core';\n+import { Product } from '../product.model';\n+@Component({\n+  selector: 'app-add-products',\n+  templateUrl: './add-products.component.html',\n+  styleUrls: ['./add-products.component.css']\n+})\n+export class AddProductsComponent {\n+\n+    newProduct: Product = {\n+    name:'',\n+    description:'',\n+    price:0,\n+    img:'../../assets/images/Iphone.webp'\n+  }\n+\n+onSubmit(){\n+  this.products.push(this.newProduct);\n+  this.newProduct={\n+    name:'',\n+    description:'',\n+    price:0,\n+    img:'../../assets/images/Iphone.webp'\n+  }\n+}\n+}\n"
+                },
+                {
+                    "date": 1758373189128,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n \n onSubmit(){\n-  this.products.push(this.newProduct);\n+  // this.products.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758373282238,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,8 +14,9 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n \n onSubmit(){\n+  so\n   // this.products.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n@@ -23,30 +24,4 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n }\n }\n-import { Component } from '@angular/core';\n-import { Product } from '../product.model';\n-@Component({\n-  selector: 'app-add-products',\n-  templateUrl: './add-products.component.html',\n-  styleUrls: ['./add-products.component.css']\n-})\n-export class AddProductsComponent {\n-\n-    newProduct: Product = {\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n-  }\n-\n-onSubmit(){\n-  // this.products.push(this.newProduct);\n-  this.newProduct={\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n-  }\n-}\n-}\n"
+                },
+                {
+                    "date": 1758373287693,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n \n onSubmit(){\n-  so\n+  console.log(\"hey\")\n   // this.products.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n"
+                },
+                {
+                    "date": 1758373312207,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,9 +14,9 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n \n onSubmit(){\n-  console.log(\"hey\")\n+\n   // this.products.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n"
+                },
+                {
+                    "date": 1758373323984,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,9 +15,9 @@\n   }\n \n onSubmit(){\n \n-  // this.products.push(this.newProduct);\n+  this.products.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758373356216,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,18 +6,18 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-    newProduct: Product = {\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n+  newProduct: Product = {\n+  name:'',\n+  description:'',\n+  price:0,\n+  img:'../../assets/images/Iphone.webp'\n   }\n \n onSubmit(){\n \n-  this.products.push(this.newProduct);\n+  this.product.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758373511142,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,9 +15,9 @@\n   }\n \n onSubmit(){\n \n-  this.product.push(this.newProduct);\n+  // this.products.push(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758373978102,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,28 @@\n+import { Component } from '@angular/core';\n+import { Product } from '../product.model';\n+@Component({\n+  selector: 'app-add-products',\n+  templateUrl: './add-products.component.html',\n+  styleUrls: ['./add-products.component.css']\n+})\n+export class AddProductsComponent {\n+\n+  @outp\n+  newProduct: Product = {\n+  name:'',\n+  description:'',\n+  price:0,\n+  img:'../../assets/images/Iphone.webp'\n+  }\n+\n+onSubmit(){\n+\n+  // this.products.push(this.newProduct);\n+  this.newProduct={\n+    name:'',\n+    description:'',\n+    price:0,\n+    img:'../../assets/images/Iphone.webp'\n+  }\n+}\n+}\n"
+                },
+                {
+                    "date": 1758373983579,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,14 @@\n-import { Component } from '@angular/core';\n+import { Component, Output } from '@angular/core';\n import { Product } from '../product.model';\n @Component({\n   selector: 'app-add-products',\n   templateUrl: './add-products.component.html',\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  @outp\n+  @Output{}\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n@@ -25,31 +25,4 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n }\n }\n-import { Component } from '@angular/core';\n-import { Product } from '../product.model';\n-@Component({\n-  selector: 'app-add-products',\n-  templateUrl: './add-products.component.html',\n-  styleUrls: ['./add-products.component.css']\n-})\n-export class AddProductsComponent {\n-\n-  newProduct: Product = {\n-  name:'',\n-  description:'',\n-  price:0,\n-  img:'../../assets/images/Iphone.webp'\n-  }\n-\n-onSubmit(){\n-\n-  // this.products.push(this.newProduct);\n-  this.newProduct={\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n-  }\n-}\n-}\n"
+                },
+                {
+                    "date": 1758374018560,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  @Output{}\n+  @Output\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n"
+                },
+                {
+                    "date": 1758374058206,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  @Output\n+  @Output() product\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n"
+                },
+                {
+                    "date": 1758374068437,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  @Output() product\n+  @Output() productEmitter\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n"
+                },
+                {
+                    "date": 1758374077271,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  @Output() productEmitter\n+  @Output() productEmitter = new Even\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n"
+                },
+                {
+                    "date": 1758374082411,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,14 @@\n-import { Component, Output } from '@angular/core';\n+import { Component, EventEmitter, Output } from '@angular/core';\n import { Product } from '../product.model';\n @Component({\n   selector: 'app-add-products',\n   templateUrl: './add-products.component.html',\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  @Output() productEmitter = new Even\n+  @Output() productEmitter = new EventEmitter();\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n"
+                },
+                {
+                    "date": 1758374098959,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,29 @@\n+import { Component, EventEmitter, Output } from '@angular/core';\n+import { Product } from '../product.model';\n+@Component({\n+  selector: 'app-add-products',\n+  templateUrl: './add-products.component.html',\n+  styleUrls: ['./add-products.component.css']\n+})\n+export class AddProductsComponent {\n+\n+  @Output() productEmitter = new EventEmitter();\n+  newProduct: Product = {\n+  name:'',\n+  description:'',\n+  price:0,\n+  img:'../../assets/images/Iphone.webp'\n+  }\n+\n+onSubmit(){\n+\n+  // this.products.push(this.newProduct);\n+  this.p\n+  this.newProduct={\n+    name:'',\n+    description:'',\n+    price:0,\n+    img:'../../assets/images/Iphone.webp'\n+  }\n+}\n+}\n"
+                },
+                {
+                    "date": 1758374104396,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -17,41 +17,13 @@\n \n onSubmit(){\n \n   // this.products.push(this.newProduct);\n-  this.p\n+  this.productEmitter.emit();\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n     img:'../../assets/images/Iphone.webp'\n   }\n }\n }\n-import { Component, EventEmitter, Output } from '@angular/core';\n-import { Product } from '../product.model';\n-@Component({\n-  selector: 'app-add-products',\n-  templateUrl: './add-products.component.html',\n-  styleUrls: ['./add-products.component.css']\n-})\n-export class AddProductsComponent {\n-\n-  @Output() productEmitter = new EventEmitter();\n-  newProduct: Product = {\n-  name:'',\n-  description:'',\n-  price:0,\n-  img:'../../assets/images/Iphone.webp'\n-  }\n-\n-onSubmit(){\n-\n-  // this.products.push(this.newProduct);\n-  this.newProduct={\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n-  }\n-}\n-}\n"
+                },
+                {
+                    "date": 1758374114528,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -17,9 +17,9 @@\n \n onSubmit(){\n \n   // this.products.push(this.newProduct);\n-  this.productEmitter.emit();\n+  this.productEmitter.emit(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758375577888,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -17,9 +17,9 @@\n \n onSubmit(){\n \n   // this.products.push(this.newProduct);\n-  this.productEmitter.emit(this.newProduct);\n+  this.productEmitter.emit(newP);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758375593651,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -17,9 +17,9 @@\n \n onSubmit(){\n \n   // this.products.push(this.newProduct);\n-  this.productEmitter.emit(newP);\n+  this.productEmitter.emit()\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758375632030,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -17,9 +17,9 @@\n \n onSubmit(){\n \n   // this.products.push(this.newProduct);\n-  this.productEmitter.emit()\n+  this.productEmitter.emit(this.newProduct));\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758378254041,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  @Output() productEmitter = new EventEmitter();\n+  // @Output() productEmitter = new EventEmitter();\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n@@ -17,9 +17,9 @@\n \n onSubmit(){\n \n   // this.products.push(this.newProduct);\n-  this.productEmitter.emit(this.newProduct));\n+  this.productEmitter.emit(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758378301621,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-  // @Output() productEmitter = new EventEmitter();\n+\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n@@ -17,9 +17,9 @@\n \n onSubmit(){\n \n   // this.products.push(this.newProduct);\n-  this.productEmitter.emit(this.newProduct);\n+  // this.productEmitter.emit(this.newProduct);\n   this.newProduct={\n     name:'',\n     description:'',\n     price:0,\n"
+                },
+                {
+                    "date": 1758378306823,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,30 @@\n+import { Component, EventEmitter, Output } from '@angular/core';\n+import { Product } from '../product.model';\n+@Component({\n+  selector: 'app-add-products',\n+  templateUrl: './add-products.component.html',\n+  styleUrls: ['./add-products.component.css']\n+})\n+export class AddProductsComponent {\n+\n+\n+  newProduct: Product = {\n+  name:'',\n+  description:'',\n+  price:0,\n+  img:'../../assets/images/Iphone.webp'\n+  }\n+\n+    // @Output() productEmitter = new EventEmitter();\n+onSubmit(){\n+\n+  // this.products.push(this.newProduct);\n+  // this.productEmitter.emit(this.newProduct);\n+  this.newProduct={\n+    name:'',\n+    description:'',\n+    price:0,\n+    img:'../../assets/images/Iphone.webp'\n+  }\n+}\n+}\n"
+                },
+                {
+                    "date": 1758378338733,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,17 +6,17 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-\n+con\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n   img:'../../assets/images/Iphone.webp'\n   }\n \n-    // @Output() productEmitter = new EventEmitter();\n+  // @Output() productEmitter = new EventEmitter();\n onSubmit(){\n \n   // this.products.push(this.newProduct);\n   // this.productEmitter.emit(this.newProduct);\n@@ -27,33 +27,4 @@\n     img:'../../assets/images/Iphone.webp'\n   }\n }\n }\n-import { Component, EventEmitter, Output } from '@angular/core';\n-import { Product } from '../product.model';\n-@Component({\n-  selector: 'app-add-products',\n-  templateUrl: './add-products.component.html',\n-  styleUrls: ['./add-products.component.css']\n-})\n-export class AddProductsComponent {\n-\n-\n-  newProduct: Product = {\n-  name:'',\n-  description:'',\n-  price:0,\n-  img:'../../assets/images/Iphone.webp'\n-  }\n-\n-onSubmit(){\n-\n-  // this.products.push(this.newProduct);\n-  // this.productEmitter.emit(this.newProduct);\n-  this.newProduct={\n-    name:'',\n-    description:'',\n-    price:0,\n-    img:'../../assets/images/Iphone.webp'\n-  }\n-}\n-}\n"
+                },
+                {
+                    "date": 1758378347858,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-constructor\n+constructor(protected)\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n"
+                },
+                {
+                    "date": 1758378355790,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -7,9 +7,9 @@\n   styleUrls: ['./add-products.component.css']\n })\n export class AddProductsComponent {\n \n-constructor(private ProductService:)\n+constructor(private ProductService:p)\n   newProduct: Product = {\n   name:'',\n   description:'',\n   price:0,\n"
+                }
+            ],
+            "date": 1757851237268,
+            "name": "Commit-0",
+            "content": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-add-products',\n  templateUrl: './add-products.component.html',\n  styleUrls: ['./add-products.component.css']\n})\nexport class AddProductsComponent {\n\n    newProduct: Product = {\n    name:'',\n    description:'',\n    price:0,\n    img:'../../assets/images/Iphone.webp'\n  }\n\nonSubmit(){\n  this.products.push(this.newProduct);\n  this.newProduct={\n    name:'',\n    description:'',\n    price:0,\n    img:'../../assets/images/Iphone.webp'\n  }\n}\n}\n"
+        }
+    ]
+}

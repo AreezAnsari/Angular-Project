@@ -1,0 +1,50 @@
+{
+    "sourceFile": "src/app/my-profile/my-profile-routing.module.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 8,
+            "patches": [
+                {
+                    "date": 1761398592497,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761398599289,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,8 @@\n import { NgModule } from '@angular/core';\n import { RouterModule, Routes } from '@angular/router';\n+import { MyProfileComponent } from './my-profile.component';\n+import { PersonalComponent } from './personal/personal.component';\n \n const routes: Routes = [\n   {\n       path: 'profile',\n"
+                },
+                {
+                    "date": 1761398775631,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,12 +1,13 @@\n import { NgModule } from '@angular/core';\n import { RouterModule, Routes } from '@angular/router';\n import { MyProfileComponent } from './my-profile.component';\n import { PersonalComponent } from './personal/personal.component';\n+import { AddressComponent } from './address/address.component';\n \n const routes: Routes = [\n   {\n-      path: 'profile',\n+      path: '',\n       component: MyProfileComponent,\n       children:[\n         {\n       path: 'personal',\n"
+                },
+                {
+                    "date": 1761398809494,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n       component: MyProfileComponent,\n       children:[\n         {\n       path: 'personal',\n-      component: PersonalComponent\n+      component: 'PersonalComponent'\n     },\n       {\n       path: 'address',\n       component: AddressComponent\n"
+                },
+                {
+                    "date": 1761398817749,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n       component: MyProfileComponent,\n       children:[\n         {\n       path: 'personal',\n-      component: 'PersonalComponent'\n+      component: PersonalComponent\n     },\n       {\n       path: 'address',\n       component: AddressComponent\n"
+                },
+                {
+                    "date": 1761398836025,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n       component: MyProfileComponent,\n       children:[\n         {\n       path: 'personal',\n-      component: PersonalComponent\n+      PersonalComponent\n     },\n       {\n       path: 'address',\n       component: AddressComponent\n"
+                },
+                {
+                    "date": 1761398842880,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,9 +10,9 @@\n       component: MyProfileComponent,\n       children:[\n         {\n       path: 'personal',\n-      PersonalComponent\n+      redirectTo: \n     },\n       {\n       path: 'address',\n       component: AddressComponent\n"
+                },
+                {
+                    "date": 1761398852066,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -11,9 +11,10 @@\n       children:[\n         {\n       path: 'personal',\n       redirectTo: 'personal',\n-      \n+      pathMatch: 'fi\n+      '\n     },\n       {\n       path: 'address',\n       component: AddressComponent\n"
+                },
+                {
+                    "date": 1761400082572,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,12 +13,12 @@\n       path: 'personal',\n       redirectTo: 'personal',\n       pathMatch: 'full'\n     },\n-      {\n-      path: 'address',\n-      component: AddressComponent\n-      },\n+    {\n+    path: 'address',\n+    component: AddressComponent\n+    },\n       ]\n     },\n ];\n \n"
+                }
+            ],
+            "date": 1761398592497,
+            "name": "Commit-0",
+            "content": "import { NgModule } from '@angular/core';\nimport { RouterModule, Routes } from '@angular/router';\n\nconst routes: Routes = [\n  {\n      path: 'profile',\n      component: MyProfileComponent,\n      children:[\n        {\n      path: 'personal',\n      component: PersonalComponent\n    },\n      {\n      path: 'address',\n      component: AddressComponent\n      },\n      {\n        path: '',\n        redirectTo: 'personal',\n        pathMatch: 'full'\n      }\n      ]\n    },\n];\n\n@NgModule({\n  imports: [RouterModule.forChild(routes)],\n  exports: [RouterModule]\n})\nexport class MyProfileRoutingModule { }\n"
+        }
+    ]
+}
